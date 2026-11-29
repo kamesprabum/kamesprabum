@@ -1,43 +1,15 @@
 {
   "username": "kamesprabum",
-  "updated_at": "2026-11-28T14:37:24.749255Z",
-  "total": 103,
-  "current_streak": 74,
-  "longest_streak": 74,
-  "active_days": 83,
+  "updated_at": "2026-11-29T14:38:09.204420Z",
+  "total": 104,
+  "current_streak": 75,
+  "longest_streak": 75,
+  "active_days": 84,
   "best_day": {
     "date": "2026-09-05",
     "count": 7
   },
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1492,6 +1464,10 @@
     },
     {
       "date": "2026-11-28",
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
       "count": 0
     }
   ]
